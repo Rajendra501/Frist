@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>User Registration Form</title>
+</head>
+<body>
+<h1 style="color: red; text-align: center;">Durga Software Solutions</h1>
+<h2 style="color: blue; text-align: center;">User Registration Page</h2>
+<form method="post" action="./reg">
+ <table style="margin-left: auto; margin-right: auto;">
+   <tr>
+     <td>User Name</td>
+     <td><input type="text" name="uname"></td>
+   </tr>
+   <tr>
+     <td>User Qualifications</td>
+     <td>
+       <input type="checkbox" name="uqual" value="BSC">BSC
+       <input type="checkbox" name="uqual" value="BTECH">BTech
+       <input type="checkbox" name="uqual" value="MCA">MCA
+       <input type="checkbox" name="uqual" value="MTECH">MTech
+       <input type="checkbox" name="uqual" value="PHD">PHD
+     </td>
+   </tr>
+   <tr>
+     <td>User Gender</td>
+     <td>
+       <input type="radio" name="ugender" value="MALE"> MALE
+       <input type="radio" name="ugender" value="FEMALE"> FEMALE
+     </td>
+   </tr>
+   <tr>
+     <td>User Skill Set</td>
+     <td>
+       <select name="uskillSet" multiple="multiple">
+         <option value="JAVA">JAVA</option>
+         <option value=".NET">.NET</option>
+         <option value="PYTHON">PYTHON</option>
+         <option value="AWS">AWS</option>
+         <option value="ORACLE">ORACLE</option>
+       </select>
+     </td>
+   </tr>
+   <tr>
+     <td>User Profession</td>
+     <td>
+       <select name="uprofession">
+         <option value="Student">Student</option>
+         <option value="Employee">Employee</option>
+         <option value="Teacher">Teacher</option>
+       </select>
+     </td>
+   </tr>
+   <tr>
+     <td>User Address</td>
+     <td>
+       <textarea name="uaddress" rows="5" cols="25"></textarea>
+     </td>
+   </tr>
+   <tr>
+     <td><input type="submit" value="Register"></td>
+   </tr>
+ </table>
+</form>
+</body>
+</html>
